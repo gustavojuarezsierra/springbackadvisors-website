@@ -202,3 +202,16 @@ Each package is now a version, MAJOR.MINOR.PATCH (MAJOR = redesign or structural
 ## v0.11.2 (Nov 20, 2026)
 - 001: Language switch: unselected language is now transparent (shows the menu background) in both themes, instead of white. Selected stays light blue.
 - 002: `v2.css` cache version 2.9 → 3.0; version comment v0.11.2. Validator: 0 errors, 0 warnings.
+
+---
+
+## v1.0.0-sample.1 — Redesign "Glow" homepage sample (branch `redesign`, Dec 2 2026)
+Reason: a prospect's site used the same theme; a web-design firm can't look like its clients. Copy and sections unchanged; only look, layout and motion.
+- New layer `assets/v3.css` + `assets/v3.js` (homepage only for now, loads after v2). No libraries; scroll and pointer work throttled to one update per frame.
+- Themes: dark = near-black with brand-blue glows; light = shades of light blue with soft blue haze instead of flat white.
+- Hero: replaced the glossy illustration with a dynamic stage. Two options to compare: **A connected systems** (default — nodes link to the Springback core, light pulses run along the lines, rotates with scroll) and **C spring** (`?hero=c` — scrolling compresses the coil, it springs back when you stop). Glowing horizon line behind both.
+- Floating glass pill nav; pill buttons with glow; equal-size cards that grow smoothly on hover with a glow and a light that follows the cursor.
+- Smoother scroll reveals (rise + fade + de-blur, staggered).
+- CTA: the button lands first, then the panel expands out from behind it. Footer: brand-blue rounded panel slides up, columns fade in one by one.
+- Section illustrations replaced by neutral glow placeholders until the new images are made.
+- Removed unused `h.coil.alt` keys. Respects reduced motion. Validator: 0 errors.
